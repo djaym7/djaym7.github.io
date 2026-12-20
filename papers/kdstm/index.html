@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>KDSTM: Neural Semi-supervised Topic Modeling with Knowledge Distillation · Jay Desai</title>
+    <meta name="description" content="KDSTM combines knowledge distillation and topic modeling to classify documents with few labels and no pretrained embeddings.">
+    <link rel="canonical" href="https://djaym7.com/papers/kdstm/">
+    <link rel="alternate" type="application/x-bibtex" href="https://djaym7.com/papers/kdstm/citation.bib">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="KDSTM: Neural Semi-supervised Topic Modeling with Knowledge Distillation">
+    <meta property="og:description" content="KDSTM combines knowledge distillation and topic modeling to classify documents with few labels and no pretrained embeddings.">
+    <meta property="og:url" content="https://djaym7.com/papers/kdstm/">
+    <meta name="twitter:card" content="summary">
+    <meta name="citation_title" content="KDSTM: Neural Semi-supervised Topic Modeling with Knowledge Distillation">
+    <meta name="citation_author" content="Weijie Xu">
+    <meta name="citation_author" content="Xiaoyu Jiang">
+    <meta name="citation_author" content="Jay Desai">
+    <meta name="citation_author" content="Bin Han">
+    <meta name="citation_author" content="Fuqin Yan">
+    <meta name="citation_author" content="Francis Iannacci">
+    <meta name="citation_publication_date" content="2022">
+    <meta name="citation_abstract_html_url" content="https://djaym7.com/papers/kdstm/">
+    <meta name="citation_language" content="en">
+    <meta name="citation_conference_title" content="Workshop on Practical Machine Learning for Developing Countries (PML4DC) at ICLR 2022">
+    <meta name="citation_arxiv_id" content="2307.01878">
+    <link rel="alternate" type="application/pdf" href="https://pml4dc.github.io/iclr2022/pdf/PML4DC_ICLR2022_11.pdf">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://djaym7.com/papers/kdstm/#paper",
+  "url": "https://djaym7.com/papers/kdstm/",
+  "mainEntityOfPage": "https://djaym7.com/papers/kdstm/",
+  "name": "KDSTM: Neural Semi-supervised Topic Modeling with Knowledge Distillation",
+  "headline": "KDSTM: Neural Semi-supervised Topic Modeling with Knowledge Distillation",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Weijie Xu"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaoyu Jiang"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://djaym7.com/#jay-desai",
+      "name": "Jay Desai",
+      "url": "https://djaym7.com/",
+      "image": "https://djaym7.com/dp.jpeg",
+      "jobTitle": "Senior Applied Scientist",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Amazon"
+      },
+      "sameAs": [
+        "https://scholar.google.com/citations?user=4e4eGucAAAAJ",
+        "https://github.com/djaym7",
+        "https://linkedin.com/in/djaym7"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Bin Han"
+    },
+    {
+      "@type": "Person",
+      "name": "Fuqin Yan"
+    },
+    {
+      "@type": "Person",
+      "name": "Francis Iannacci"
+    }
+  ],
+  "datePublished": "2022",
+  "inLanguage": "en",
+  "description": "KDSTM combines knowledge distillation and topic modeling to classify documents with few labels and no pretrained embeddings.",
+  "keywords": [
+    "knowledge distillation",
+    "semi-supervised topic modeling",
+    "text classification",
+    "resource-efficient learning"
+  ],
+  "sameAs": [
+    "https://pml4dc.github.io/iclr2022/pdf/PML4DC_ICLR2022_11.pdf"
+  ],
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Workshop on Practical Machine Learning for Developing Countries (PML4DC) at ICLR 2022"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://pml4dc.github.io/iclr2022/pdf/PML4DC_ICLR2022_11.pdf"
+  }
+}
+</script>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body id="top">
+    <a class="skip-link" href="#paper">Skip to paper</a>
+    <nav class="top-nav">
+        <div class="nav-container">
+            <a href="/" class="nav-name">Jay Desai</a>
+            <div class="nav-links">
+                <a href="/#publications">Papers</a>
+                <a href="/#patents">Patents</a>
+                <a href="/#experience">Experience</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Dark mode" aria-pressed="false">
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <main class="paper-page">
+        <article id="paper">
+            <header>
+                <p class="paper-date">Paper · 2022</p>
+                <h1>KDSTM: Neural Semi-supervised Topic Modeling with Knowledge Distillation</h1>
+                <p class="citation_author">Weijie Xu, Xiaoyu Jiang, Jay Desai, Bin Han, Fuqin Yan, Francis Iannacci</p>
+                <p class="venue">PML4DC Workshop at ICLR</p>
+            </header>
+            <nav class="paper-links" aria-label="Read and cite"><a href="https://pml4dc.github.io/iclr2022/pdf/PML4DC_ICLR2022_11.pdf">Workshop PDF</a> <a href="https://arxiv.org/abs/2307.01878">arXiv:2307.01878</a> <a href="#cite">Cite this paper</a></nav>
+            <section id="summary">
+                <h2>Research summary</h2>
+                <p>How much labeled data does a topic model need to classify documents? KDSTM uses knowledge distillation to connect patterns learned from text with the categories represented in a small labeled set. Training does not require pretrained word embeddings. In the reported comparisons, KDSTM improves on supervised topic models in accuracy, robustness and efficiency, with classification performance similar to the weakly supervised classifiers tested.</p>
+            </section>
+
+            <section id="cite">
+                <h2>Cite this paper</h2>
+
+                <pre><code>@inproceedings{kdstm,
+  title = {{KDSTM: Neural Semi-supervised Topic Modeling with Knowledge Distillation}},
+  author = {Weijie Xu and Xiaoyu Jiang and Jay Desai and Bin Han and Fuqin Yan and Francis Iannacci},
+  year = {2022},
+  booktitle = {{Workshop on Practical Machine Learning for Developing Countries (PML4DC) at ICLR 2022}},
+  url = {https://pml4dc.github.io/iclr2022/pdf/PML4DC_ICLR2022_11.pdf}
+}</code></pre>
+                <div class="paper-links">
+                    <a href="citation.bib" download="kdstm.bib">Download BibTeX</a>
+                    <a href="/publications.json" download>All papers (CSL JSON)</a>
+                </div>
+            </section>
+        </article>
+        <footer><a href="/#publications">← All papers by Jay Desai</a></footer>
+    </main>
+    <script>
+        (function () {
+            const button = document.getElementById('themeToggle');
+            const html = document.documentElement;
+            function applyTheme(dark) {
+                html.dataset.theme = dark ? 'dark' : 'light';
+                button.setAttribute('aria-pressed', String(dark));
+            }
+            let stored;
+            try { stored = localStorage.getItem('theme'); } catch {}
+            applyTheme(stored ? stored === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches);
+            button.addEventListener('click', function () {
+                applyTheme(html.dataset.theme !== 'dark');
+                try { localStorage.setItem('theme', html.dataset.theme); } catch {}
+            });
+        })();
+    </script>
+</body>
+</html>

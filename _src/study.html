@@ -1,0 +1,17 @@
+<section id="results">
+    <h2>What changed on SWE-bench Verified?</h2>
+    <p>In the original benchmark analysis, we compared 14 public agents with human reference patches. In a separate experiment, we ran 14 models on the same 500 issues per condition. We added a short instruction to keep the fix small and avoid unrelated edits. Agents could still run tests to check their work.</p>
+    <table>
+        <caption>Effects of the prompt across 14 models</caption>
+        <thead><tr><th scope="col">Measure</th><th scope="col">Change</th></tr></thead>
+        <tbody>
+            <tr><th scope="row">Mean Over-Engineering Score</th><td>40% lower <small>95% confidence interval of 29–50%</small></td></tr>
+            <tr><th scope="row">Score excluding changes to test files</th><td>14% lower <small>95% confidence interval of 8.5–19.7%</small></td></tr>
+            <tr><th scope="row">Issue resolution rate</th><td>+0.6 percentage points <small>No significant difference overall</small></td></tr>
+        </tbody>
+    </table>
+    <p class="source-note">See the <a href="https://arxiv.org/pdf/2612.04613v2#page=5">analysis of test files</a> and <a href="https://arxiv.org/pdf/2612.04613v2#page=6">per-model results in Table 6</a>.</p>
+    <h2>How to interpret the score</h2>
+    <p>The line-based Over-Engineering Score divides lines added and removed by the agent by the corresponding count in the human fix. For example, if the agent changes 24 lines and the reference changes eight, the score is 3. A different solution may legitimately take more lines. The benchmark tests evaluate correctness separately.</p>
+    <p>The score fell in 13 of 14 models. The smaller effect when we exclude test files matters for teams that expect new tests with every fix. The 40% figure describes the average reduction in the score across models. It does not measure time saved in code review.</p>
+</section>

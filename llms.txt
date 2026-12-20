@@ -1,0 +1,20 @@
+# Jay Desai
+
+> Papers and preprints by Jay Desai and collaborators. The newest paper is first.
+
+## Papers
+
+- [Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It](https://djaym7.com/papers/dont-over-engineer-it/) (2026). How much extra code do AI agents write? A SWE-bench study of patch size and a prompt that reduced the mean Over-Engineering Score by 40% across 14 models. [Source](https://arxiv.org/abs/2612.04613)
+- [Enhancing Fact Verification with Causal Knowledge Graphs and Transformer-Based Retrieval for Deductive Reasoning](https://djaym7.com/papers/causal-fact-verification/) (2024). How can a language model check causal claims in accident reports? This FEVER paper combines a causal graph with transformer-based evidence retrieval. [Source](https://aclanthology.org/2024.fever-1.20/)
+- [HR-Agent: A Task-Oriented Dialogue (TOD) LLM Agent Tailored for HR Applications](https://djaym7.com/papers/hr-agent/) (2024). HR-Agent uses language models to prepare dialogue workflows for tasks such as access requests while keeping live conversations out of the model at inference. [Source](https://arxiv.org/abs/2410.11239)
+- [LOLAMEME: Logic, Language, Memory, Mechanistic Framework](https://djaym7.com/papers/lolameme/) (2024). LOLAMEME uses two synthetic languages to study how GPT-2, Hyena and the hybrid THEX model handle logic, memory and hidden structure. [Source](https://arxiv.org/abs/2406.02592)
+- [JADS: A Framework for Self-supervised Joint Aspect Discovery and Summarization](https://djaym7.com/papers/jads/) (2024). JADS learns to find topics and summarize them jointly using sentences mixed from different documents and their existing summaries. [Source](https://arxiv.org/abs/2405.18642)
+- [S2vNTM: Semi-supervised vMF Neural Topic Modeling](https://djaym7.com/papers/s2vntm/) (2023). S2vNTM studies how a small set of seed keywords can guide a neural topic model for text classification with limited training resources. [Source](https://pml4dc.github.io/iclr2023/pdf/PML4DC_ICLR2023_30.pdf)
+- [KDSTM: Neural Semi-supervised Topic Modeling with Knowledge Distillation](https://djaym7.com/papers/kdstm/) (2022). KDSTM combines knowledge distillation and topic modeling to classify documents with few labels and no pretrained embeddings. [Source](https://pml4dc.github.io/iclr2022/pdf/PML4DC_ICLR2022_11.pdf)
+- [Attention-based Region of Interest (ROI) Detection for Speech Emotion Recognition](https://djaym7.com/papers/speech-emotion-recognition/) (2022). An attention-based approach finds the moments in audio and video that carry cues to a speaker’s emotion and compares those regions across modalities. [Source](https://arxiv.org/abs/2203.03428)
+- [Smartphone-Based Obstacle Detection for Visually Impaired People](https://djaym7.com/papers/smartphone-obstacle-detection/) (2017). A smartphone-based assistive system pairs ultrasonic distance measurements with camera-based object recognition and audio and vibration feedback. [Source](https://doi.org/10.1109/ICIIECS.2017.8275916)
+
+## References
+
+- [CSL JSON](https://djaym7.com/publications.json)
+- [BibTeX](https://djaym7.com/publications.bib)

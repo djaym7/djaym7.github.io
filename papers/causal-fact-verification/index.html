@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Enhancing Fact Verification with Causal Knowledge Graphs and Transformer-Based Retrieval for Deductive Reasoning · Jay Desai</title>
+    <meta name="description" content="How can a language model check causal claims in accident reports? This FEVER paper combines a causal graph with transformer-based evidence retrieval.">
+    <link rel="canonical" href="https://djaym7.com/papers/causal-fact-verification/">
+    <link rel="alternate" type="application/x-bibtex" href="https://djaym7.com/papers/causal-fact-verification/citation.bib">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Enhancing Fact Verification with Causal Knowledge Graphs and Transformer-Based Retrieval for Deductive Reasoning">
+    <meta property="og:description" content="How can a language model check causal claims in accident reports? This FEVER paper combines a causal graph with transformer-based evidence retrieval.">
+    <meta property="og:url" content="https://djaym7.com/papers/causal-fact-verification/">
+    <meta name="twitter:card" content="summary">
+    <meta name="citation_title" content="Enhancing Fact Verification with Causal Knowledge Graphs and Transformer-Based Retrieval for Deductive Reasoning">
+    <meta name="citation_author" content="Fiona Anting Tan">
+    <meta name="citation_author" content="Jay Desai">
+    <meta name="citation_author" content="Srinivasan H. Sengamedu">
+    <meta name="citation_publication_date" content="2024/11/15">
+    <meta name="citation_abstract_html_url" content="https://djaym7.com/papers/causal-fact-verification/">
+    <meta name="citation_language" content="en">
+    <meta name="citation_conference_title" content="Proceedings of the Seventh Fact Extraction and VERification Workshop (FEVER)">
+    <meta name="citation_firstpage" content="151">
+    <meta name="citation_lastpage" content="169">
+    <meta name="citation_doi" content="10.18653/v1/2024.fever-1.20">
+    <link rel="alternate" type="application/pdf" href="https://aclanthology.org/2024.fever-1.20.pdf">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://djaym7.com/papers/causal-fact-verification/#paper",
+  "url": "https://djaym7.com/papers/causal-fact-verification/",
+  "mainEntityOfPage": "https://djaym7.com/papers/causal-fact-verification/",
+  "name": "Enhancing Fact Verification with Causal Knowledge Graphs and Transformer-Based Retrieval for Deductive Reasoning",
+  "headline": "Enhancing Fact Verification with Causal Knowledge Graphs and Transformer-Based Retrieval for Deductive Reasoning",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Fiona Anting Tan"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://djaym7.com/#jay-desai",
+      "name": "Jay Desai",
+      "url": "https://djaym7.com/",
+      "image": "https://djaym7.com/dp.jpeg",
+      "jobTitle": "Senior Applied Scientist",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Amazon"
+      },
+      "sameAs": [
+        "https://scholar.google.com/citations?user=4e4eGucAAAAJ",
+        "https://github.com/djaym7",
+        "https://linkedin.com/in/djaym7"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Srinivasan H. Sengamedu"
+    }
+  ],
+  "datePublished": "2024-11-15",
+  "inLanguage": "en",
+  "description": "How can a language model check causal claims in accident reports? This FEVER paper combines a causal graph with transformer-based evidence retrieval.",
+  "keywords": [
+    "fact verification",
+    "causal knowledge graphs",
+    "deductive reasoning",
+    "retrieval-augmented generation",
+    "accident investigation"
+  ],
+  "sameAs": [
+    "https://aclanthology.org/2024.fever-1.20/",
+    "https://doi.org/10.18653/v1/2024.fever-1.20"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.18653/v1/2024.fever-1.20"
+  },
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Proceedings of the Seventh Fact Extraction and VERification Workshop (FEVER)"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://aclanthology.org/2024.fever-1.20.pdf"
+  }
+}
+</script>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body id="top">
+    <a class="skip-link" href="#paper">Skip to paper</a>
+    <nav class="top-nav">
+        <div class="nav-container">
+            <a href="/" class="nav-name">Jay Desai</a>
+            <div class="nav-links">
+                <a href="/#publications">Papers</a>
+                <a href="/#patents">Patents</a>
+                <a href="/#experience">Experience</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Dark mode" aria-pressed="false">
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <main class="paper-page">
+        <article id="paper">
+            <header>
+                <p class="paper-date">Paper · 2024-11-15</p>
+                <h1>Enhancing Fact Verification with Causal Knowledge Graphs and Transformer-Based Retrieval for Deductive Reasoning</h1>
+                <p class="citation_author">Fiona Anting Tan, Jay Desai, Srinivasan H. Sengamedu</p>
+                <p class="venue">Seventh FEVER Workshop at EMNLP · Oral presentation · pp. 151–169</p>
+            </header>
+            <nav class="paper-links" aria-label="Read and cite"><a href="https://aclanthology.org/2024.fever-1.20/">ACL Anthology</a> <a href="https://aclanthology.org/2024.fever-1.20.pdf">Full paper (PDF)</a> <a href="#cite">Cite this paper</a></nav>
+            <section id="summary">
+                <h2>Research summary</h2>
+                <p>Accident reports often describe a sequence of events without spelling out every causal link. We study how a language model can check a claim about the cause of an accident using that evidence. The model first extracts cause-and-effect relationships from text to build a graph. A RoBERTa-based graph network then selects relevant nodes. Giving the language model the resulting chains of evidence improves its causal deduction on the accident investigation task.</p>
+            </section>
+
+            <section id="cite">
+                <h2>Cite this paper</h2>
+                <p class="identifier">DOI <a href="https://doi.org/10.18653/v1/2024.fever-1.20">10.18653/v1/2024.fever-1.20</a></p>
+                <pre><code>@inproceedings{causal-fact-verification,
+  title = {{Enhancing Fact Verification with Causal Knowledge Graphs and Transformer-Based Retrieval for Deductive Reasoning}},
+  author = {Fiona Anting Tan and Jay Desai and Srinivasan H. Sengamedu},
+  year = {2024},
+  booktitle = {{Proceedings of the Seventh Fact Extraction and VERification Workshop (FEVER)}},
+  publisher = {Association for Computational Linguistics},
+  pages = {151--169},
+  doi = {10.18653/v1/2024.fever-1.20},
+  url = {https://aclanthology.org/2024.fever-1.20/}
+}</code></pre>
+                <div class="paper-links">
+                    <a href="citation.bib" download="causal-fact-verification.bib">Download BibTeX</a>
+                    <a href="/publications.json" download>All papers (CSL JSON)</a>
+                </div>
+            </section>
+        </article>
+        <footer><a href="/#publications">← All papers by Jay Desai</a></footer>
+    </main>
+    <script>
+        (function () {
+            const button = document.getElementById('themeToggle');
+            const html = document.documentElement;
+            function applyTheme(dark) {
+                html.dataset.theme = dark ? 'dark' : 'light';
+                button.setAttribute('aria-pressed', String(dark));
+            }
+            let stored;
+            try { stored = localStorage.getItem('theme'); } catch {}
+            applyTheme(stored ? stored === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches);
+            button.addEventListener('click', function () {
+                applyTheme(html.dataset.theme !== 'dark');
+                try { localStorage.setItem('theme', html.dataset.theme); } catch {}
+            });
+        })();
+    </script>
+</body>
+</html>

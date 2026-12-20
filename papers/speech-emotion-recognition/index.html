@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Attention-based Region of Interest (ROI) Detection for Speech Emotion Recognition · Jay Desai</title>
+    <meta name="description" content="An attention-based approach finds the moments in audio and video that carry cues to a speaker’s emotion and compares those regions across modalities.">
+    <link rel="canonical" href="https://djaym7.com/papers/speech-emotion-recognition/">
+    <link rel="alternate" type="application/x-bibtex" href="https://djaym7.com/papers/speech-emotion-recognition/citation.bib">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Attention-based Region of Interest (ROI) Detection for Speech Emotion Recognition">
+    <meta property="og:description" content="An attention-based approach finds the moments in audio and video that carry cues to a speaker’s emotion and compares those regions across modalities.">
+    <meta property="og:url" content="https://djaym7.com/papers/speech-emotion-recognition/">
+    <meta name="twitter:card" content="summary">
+    <meta name="citation_title" content="Attention-based Region of Interest (ROI) Detection for Speech Emotion Recognition">
+    <meta name="citation_author" content="Jay Desai">
+    <meta name="citation_author" content="Houwei Cao">
+    <meta name="citation_author" content="Ravi Shah">
+    <meta name="citation_publication_date" content="2022/03/03">
+    <meta name="citation_abstract_html_url" content="https://djaym7.com/papers/speech-emotion-recognition/">
+    <meta name="citation_language" content="en">
+    <meta name="citation_doi" content="10.48550/arXiv.2203.03428">
+    <meta name="citation_arxiv_id" content="2203.03428">
+    <link rel="alternate" type="application/pdf" href="https://arxiv.org/pdf/2203.03428">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://djaym7.com/papers/speech-emotion-recognition/#paper",
+  "url": "https://djaym7.com/papers/speech-emotion-recognition/",
+  "mainEntityOfPage": "https://djaym7.com/papers/speech-emotion-recognition/",
+  "name": "Attention-based Region of Interest (ROI) Detection for Speech Emotion Recognition",
+  "headline": "Attention-based Region of Interest (ROI) Detection for Speech Emotion Recognition",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://djaym7.com/#jay-desai",
+      "name": "Jay Desai",
+      "url": "https://djaym7.com/",
+      "image": "https://djaym7.com/dp.jpeg",
+      "jobTitle": "Senior Applied Scientist",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Amazon"
+      },
+      "sameAs": [
+        "https://scholar.google.com/citations?user=4e4eGucAAAAJ",
+        "https://github.com/djaym7",
+        "https://linkedin.com/in/djaym7"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Houwei Cao"
+    },
+    {
+      "@type": "Person",
+      "name": "Ravi Shah"
+    }
+  ],
+  "datePublished": "2022-03-03",
+  "inLanguage": "en",
+  "description": "An attention-based approach finds the moments in audio and video that carry cues to a speaker’s emotion and compares those regions across modalities.",
+  "keywords": [
+    "speech emotion recognition",
+    "attention",
+    "recurrent neural networks",
+    "multimodal learning"
+  ],
+  "sameAs": [
+    "https://arxiv.org/abs/2203.03428",
+    "https://doi.org/10.48550/arXiv.2203.03428"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.48550/arXiv.2203.03428"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2203.03428"
+  }
+}
+</script>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body id="top">
+    <a class="skip-link" href="#paper">Skip to paper</a>
+    <nav class="top-nav">
+        <div class="nav-container">
+            <a href="/" class="nav-name">Jay Desai</a>
+            <div class="nav-links">
+                <a href="/#publications">Papers</a>
+                <a href="/#patents">Patents</a>
+                <a href="/#experience">Experience</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Dark mode" aria-pressed="false">
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <main class="paper-page">
+        <article id="paper">
+            <header>
+                <p class="paper-date">Paper · 2022-03-03</p>
+                <h1>Attention-based Region of Interest (ROI) Detection for Speech Emotion Recognition</h1>
+                <p class="citation_author">Jay Desai, Houwei Cao, Ravi Shah</p>
+                <p class="venue">arXiv preprint</p>
+            </header>
+            <nav class="paper-links" aria-label="Read and cite"><a href="https://arxiv.org/abs/2203.03428">arXiv:2203.03428</a> <a href="https://arxiv.org/pdf/2203.03428">Full paper (PDF)</a> <a href="#cite">Cite this paper</a></nav>
+            <section id="summary">
+                <h2>Research summary</h2>
+                <p>A single emotion label for an entire utterance can conceal short changes in a speaker’s voice or facial expression. We use attention in recurrent neural networks to locate the moments that contribute most to a prediction. We compare the intervals selected from audio and video and evaluate how well the models recognize six emotions. This analysis lets us examine when the two signals carry emotional information within a clip.</p>
+            </section>
+
+            <section id="cite">
+                <h2>Cite this paper</h2>
+                <p class="identifier">DOI <a href="https://doi.org/10.48550/arXiv.2203.03428">10.48550/arXiv.2203.03428</a></p>
+                <pre><code>@misc{speech-emotion-recognition,
+  title = {{Attention-based Region of Interest (ROI) Detection for Speech Emotion Recognition}},
+  author = {Jay Desai and Houwei Cao and Ravi Shah},
+  year = {2022},
+  eprint = {2203.03428},
+  archivePrefix = {arXiv},
+  doi = {10.48550/arXiv.2203.03428},
+  url = {https://arxiv.org/abs/2203.03428}
+}</code></pre>
+                <div class="paper-links">
+                    <a href="citation.bib" download="speech-emotion-recognition.bib">Download BibTeX</a>
+                    <a href="/publications.json" download>All papers (CSL JSON)</a>
+                </div>
+            </section>
+        </article>
+        <footer><a href="/#publications">← All papers by Jay Desai</a></footer>
+    </main>
+    <script>
+        (function () {
+            const button = document.getElementById('themeToggle');
+            const html = document.documentElement;
+            function applyTheme(dark) {
+                html.dataset.theme = dark ? 'dark' : 'light';
+                button.setAttribute('aria-pressed', String(dark));
+            }
+            let stored;
+            try { stored = localStorage.getItem('theme'); } catch {}
+            applyTheme(stored ? stored === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches);
+            button.addEventListener('click', function () {
+                applyTheme(html.dataset.theme !== 'dark');
+                try { localStorage.setItem('theme', html.dataset.theme); } catch {}
+            });
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Don&#x27;t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It · Jay Desai</title>
+    <meta name="description" content="How much extra code do AI agents write? A SWE-bench study of patch size and a prompt that reduced the mean Over-Engineering Score by 40% across 14 models.">
+    <link rel="canonical" href="https://djaym7.com/papers/dont-over-engineer-it/">
+    <link rel="alternate" type="application/x-bibtex" href="https://djaym7.com/papers/dont-over-engineer-it/citation.bib">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Don&#x27;t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It">
+    <meta property="og:description" content="How much extra code do AI agents write? A SWE-bench study of patch size and a prompt that reduced the mean Over-Engineering Score by 40% across 14 models.">
+    <meta property="og:url" content="https://djaym7.com/papers/dont-over-engineer-it/">
+    <meta name="twitter:card" content="summary">
+    <meta name="citation_title" content="Don&#x27;t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It">
+    <meta name="citation_author" content="Jay Desai">
+    <meta name="citation_author" content="Fanyou Wu">
+    <meta name="citation_author" content="Srinivasan H. Sengamedu">
+    <meta name="citation_publication_date" content="2026/12/02">
+    <meta name="citation_abstract_html_url" content="https://djaym7.com/papers/dont-over-engineer-it/">
+    <meta name="citation_language" content="en">
+    <meta name="citation_doi" content="10.48550/arXiv.2612.04613">
+    <meta name="citation_arxiv_id" content="2612.04613">
+    <link rel="alternate" type="application/pdf" href="https://arxiv.org/pdf/2612.04613">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://djaym7.com/papers/dont-over-engineer-it/#paper",
+  "url": "https://djaym7.com/papers/dont-over-engineer-it/",
+  "mainEntityOfPage": "https://djaym7.com/papers/dont-over-engineer-it/",
+  "name": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It",
+  "headline": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://djaym7.com/#jay-desai",
+      "name": "Jay Desai",
+      "url": "https://djaym7.com/",
+      "image": "https://djaym7.com/dp.jpeg",
+      "jobTitle": "Senior Applied Scientist",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Amazon"
+      },
+      "sameAs": [
+        "https://scholar.google.com/citations?user=4e4eGucAAAAJ",
+        "https://github.com/djaym7",
+        "https://linkedin.com/in/djaym7"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Fanyou Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Srinivasan H. Sengamedu"
+    }
+  ],
+  "datePublished": "2026-12-02",
+  "inLanguage": "en",
+  "description": "How much extra code do AI agents write? A SWE-bench study of patch size and a prompt that reduced the mean Over-Engineering Score by 40% across 14 models.",
+  "keywords": [
+    "AI coding agents",
+    "software engineering",
+    "SWE-bench Verified",
+    "patch size",
+    "Over-Engineering Score",
+    "prompt engineering"
+  ],
+  "sameAs": [
+    "https://arxiv.org/abs/2612.04613",
+    "https://doi.org/10.48550/arXiv.2612.04613"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.48550/arXiv.2612.04613"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.04613"
+  },
+  "dateModified": "2026-12-16"
+}
+</script>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body id="top">
+    <a class="skip-link" href="#paper">Skip to paper</a>
+    <nav class="top-nav">
+        <div class="nav-container">
+            <a href="/" class="nav-name">Jay Desai</a>
+            <div class="nav-links">
+                <a href="/#publications">Papers</a>
+                <a href="/#patents">Patents</a>
+                <a href="/#experience">Experience</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Dark mode" aria-pressed="false">
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <main class="paper-page">
+        <article id="paper">
+            <header>
+                <p class="paper-date">Latest paper · First posted 2026-12-02 · Revised 2026-12-16</p>
+                <h1>Don&#x27;t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It</h1>
+                <p class="citation_author">Jay Desai, Fanyou Wu, Srinivasan H. Sengamedu</p>
+                <p class="venue">Accepted at the AAAI 2027 Workshop on Agentic Software Engineering (AgenticSE) · Preprint</p>
+            </header>
+            <nav class="paper-links" aria-label="Read and cite"><a href="https://arxiv.org/abs/2612.04613">arXiv:2612.04613</a> <a href="https://arxiv.org/pdf/2612.04613">Full paper (PDF)</a> <a href="#cite">Cite this paper</a></nav>
+            <section id="summary">
+                <h2>Research summary</h2>
+                <p>A coding agent can fix a bug and still leave a reviewer with hundreds of unrelated changes. We compare the size and location of agent edits with the human reference fix for 6,790 agent–task pairs on SWE-bench Verified. We then test a short instruction asking agents to limit their edits to the requested fix. Across 14 models from seven providers, the mean Over-Engineering Score fell by 40% on average. Most of the reduction came from edits to files the reference fix left untouched. The overall change in the proportion of issues resolved was not statistically significant.</p>
+            </section>
+            <section id="results">
+    <h2>What changed on SWE-bench Verified?</h2>
+    <p>In the original benchmark analysis, we compared 14 public agents with human reference patches. In a separate experiment, we ran 14 models on the same 500 issues per condition. We added a short instruction to keep the fix small and avoid unrelated edits. Agents could still run tests to check their work.</p>
+    <table>
+        <caption>Effects of the prompt across 14 models</caption>
+        <thead><tr><th scope="col">Measure</th><th scope="col">Change</th></tr></thead>
+        <tbody>
+            <tr><th scope="row">Mean Over-Engineering Score</th><td>40% lower <small>95% confidence interval of 29–50%</small></td></tr>
+            <tr><th scope="row">Score excluding changes to test files</th><td>14% lower <small>95% confidence interval of 8.5–19.7%</small></td></tr>
+            <tr><th scope="row">Issue resolution rate</th><td>+0.6 percentage points <small>No significant difference overall</small></td></tr>
+        </tbody>
+    </table>
+    <p class="source-note">See the <a href="https://arxiv.org/pdf/2612.04613v2#page=5">analysis of test files</a> and <a href="https://arxiv.org/pdf/2612.04613v2#page=6">per-model results in Table 6</a>.</p>
+    <h2>How to interpret the score</h2>
+    <p>The line-based Over-Engineering Score divides lines added and removed by the agent by the corresponding count in the human fix. For example, if the agent changes 24 lines and the reference changes eight, the score is 3. A different solution may legitimately take more lines. The benchmark tests evaluate correctness separately.</p>
+    <p>The score fell in 13 of 14 models. The smaller effect when we exclude test files matters for teams that expect new tests with every fix. The 40% figure describes the average reduction in the score across models. It does not measure time saved in code review.</p>
+</section>
+
+            <section id="cite">
+                <h2>Cite this paper</h2>
+                <p class="identifier">DOI <a href="https://doi.org/10.48550/arXiv.2612.04613">10.48550/arXiv.2612.04613</a></p>
+                <pre><code>@misc{dont-over-engineer-it,
+  title = {{Don&#x27;t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It}},
+  author = {Jay Desai and Fanyou Wu and Srinivasan H. Sengamedu},
+  year = {2026},
+  eprint = {2612.04613},
+  archivePrefix = {arXiv},
+  doi = {10.48550/arXiv.2612.04613},
+  url = {https://arxiv.org/abs/2612.04613}
+}</code></pre>
+                <div class="paper-links">
+                    <a href="citation.bib" download="dont-over-engineer-it.bib">Download BibTeX</a>
+                    <a href="/publications.json" download>All papers (CSL JSON)</a>
+                </div>
+            </section>
+        </article>
+        <footer><a href="/#publications">← All papers by Jay Desai</a></footer>
+    </main>
+    <script>
+        (function () {
+            const button = document.getElementById('themeToggle');
+            const html = document.documentElement;
+            function applyTheme(dark) {
+                html.dataset.theme = dark ? 'dark' : 'light';
+                button.setAttribute('aria-pressed', String(dark));
+            }
+            let stored;
+            try { stored = localStorage.getItem('theme'); } catch {}
+            applyTheme(stored ? stored === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches);
+            button.addEventListener('click', function () {
+                applyTheme(html.dataset.theme !== 'dark');
+                try { localStorage.setItem('theme', html.dataset.theme); } catch {}
+            });
+        })();
+    </script>
+</body>
+</html>

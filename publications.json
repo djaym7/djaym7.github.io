@@ -1,0 +1,330 @@
+[
+  {
+    "id": "dont-over-engineer-it",
+    "type": "article",
+    "title": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It",
+    "author": [
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Fanyou",
+        "family": "Wu"
+      },
+      {
+        "given": "Srinivasan H.",
+        "family": "Sengamedu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2612.04613",
+    "keyword": "AI coding agents, software engineering, SWE-bench Verified, patch size, Over-Engineering Score, prompt engineering",
+    "DOI": "10.48550/arXiv.2612.04613",
+    "archive": "arXiv",
+    "archive_location": "2612.04613"
+  },
+  {
+    "id": "causal-fact-verification",
+    "type": "paper-conference",
+    "title": "Enhancing Fact Verification with Causal Knowledge Graphs and Transformer-Based Retrieval for Deductive Reasoning",
+    "author": [
+      {
+        "given": "Fiona Anting",
+        "family": "Tan"
+      },
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Srinivasan H.",
+        "family": "Sengamedu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          11,
+          15
+        ]
+      ]
+    },
+    "URL": "https://aclanthology.org/2024.fever-1.20/",
+    "keyword": "fact verification, causal knowledge graphs, deductive reasoning, retrieval-augmented generation, accident investigation",
+    "container-title": "Proceedings of the Seventh Fact Extraction and VERification Workshop (FEVER)",
+    "DOI": "10.18653/v1/2024.fever-1.20",
+    "page": "151-169",
+    "publisher": "Association for Computational Linguistics"
+  },
+  {
+    "id": "hr-agent",
+    "type": "article",
+    "title": "HR-Agent: A Task-Oriented Dialogue (TOD) LLM Agent Tailored for HR Applications",
+    "author": [
+      {
+        "given": "Weijie",
+        "family": "Xu"
+      },
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Fanyou",
+        "family": "Wu"
+      },
+      {
+        "given": "Josef",
+        "family": "Valvoda"
+      },
+      {
+        "given": "Srinivasan H.",
+        "family": "Sengamedu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          15
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2410.11239",
+    "keyword": "task-oriented dialogue, language models, HR automation, conversational agents",
+    "DOI": "10.48550/arXiv.2410.11239",
+    "archive": "arXiv",
+    "archive_location": "2410.11239"
+  },
+  {
+    "id": "lolameme",
+    "type": "article",
+    "title": "LOLAMEME: Logic, Language, Memory, Mechanistic Framework",
+    "author": [
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Xiaobo",
+        "family": "Guo"
+      },
+      {
+        "given": "Srinivasan H.",
+        "family": "Sengamedu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          5,
+          31
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2406.02592",
+    "keyword": "mechanistic interpretability, language modeling, logical reasoning, memory, GPT-2, Hyena",
+    "DOI": "10.48550/arXiv.2406.02592",
+    "archive": "arXiv",
+    "archive_location": "2406.02592"
+  },
+  {
+    "id": "jads",
+    "type": "article",
+    "title": "JADS: A Framework for Self-supervised Joint Aspect Discovery and Summarization",
+    "author": [
+      {
+        "given": "Xiaobo",
+        "family": "Guo"
+      },
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Srinivasan H.",
+        "family": "Sengamedu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          5,
+          28
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2405.18642",
+    "keyword": "multi-document summarization, aspect discovery, self-supervised learning, topic discovery",
+    "DOI": "10.48550/arXiv.2405.18642",
+    "archive": "arXiv",
+    "archive_location": "2405.18642"
+  },
+  {
+    "id": "s2vntm",
+    "type": "paper-conference",
+    "title": "S2vNTM: Semi-supervised vMF Neural Topic Modeling",
+    "author": [
+      {
+        "given": "Weijie",
+        "family": "Xu"
+      },
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Srinivasan",
+        "family": "Sengamedu"
+      },
+      {
+        "given": "Xiaoyu",
+        "family": "Jiang"
+      },
+      {
+        "given": "Francis",
+        "family": "Iannacci"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          5,
+          5
+        ]
+      ]
+    },
+    "URL": "https://pml4dc.github.io/iclr2023/pdf/PML4DC_ICLR2023_30.pdf",
+    "keyword": "semi-supervised learning, neural topic modeling, seed keywords, text classification, von Mises–Fisher distribution",
+    "container-title": "Workshop on Practical Machine Learning for Developing Countries (PML4DC) at ICLR 2023"
+  },
+  {
+    "id": "kdstm",
+    "type": "paper-conference",
+    "title": "KDSTM: Neural Semi-supervised Topic Modeling with Knowledge Distillation",
+    "author": [
+      {
+        "given": "Weijie",
+        "family": "Xu"
+      },
+      {
+        "given": "Xiaoyu",
+        "family": "Jiang"
+      },
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Bin",
+        "family": "Han"
+      },
+      {
+        "given": "Fuqin",
+        "family": "Yan"
+      },
+      {
+        "given": "Francis",
+        "family": "Iannacci"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "URL": "https://pml4dc.github.io/iclr2022/pdf/PML4DC_ICLR2022_11.pdf",
+    "keyword": "knowledge distillation, semi-supervised topic modeling, text classification, resource-efficient learning",
+    "container-title": "Workshop on Practical Machine Learning for Developing Countries (PML4DC) at ICLR 2022"
+  },
+  {
+    "id": "speech-emotion-recognition",
+    "type": "article",
+    "title": "Attention-based Region of Interest (ROI) Detection for Speech Emotion Recognition",
+    "author": [
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Houwei",
+        "family": "Cao"
+      },
+      {
+        "given": "Ravi",
+        "family": "Shah"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          3,
+          3
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2203.03428",
+    "keyword": "speech emotion recognition, attention, recurrent neural networks, multimodal learning",
+    "DOI": "10.48550/arXiv.2203.03428",
+    "archive": "arXiv",
+    "archive_location": "2203.03428"
+  },
+  {
+    "id": "smartphone-obstacle-detection",
+    "type": "paper-conference",
+    "title": "Smartphone-Based Obstacle Detection for Visually Impaired People",
+    "author": [
+      {
+        "given": "Samir",
+        "family": "Patel"
+      },
+      {
+        "given": "Amit",
+        "family": "Kumar"
+      },
+      {
+        "given": "Pradeep",
+        "family": "Yadav"
+      },
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Dipali",
+        "family": "Patil"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          3
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1109/ICIIECS.2017.8275916",
+    "keyword": "assistive technology, obstacle detection, computer vision, ultrasonic sensing, accessible navigation",
+    "container-title": "2017 International Conference on Innovations in Information, Embedded and Communication Systems (ICIIECS)",
+    "DOI": "10.1109/ICIIECS.2017.8275916",
+    "page": "1-3",
+    "publisher": "IEEE"
+  }
+]

@@ -1,0 +1,169 @@
+[
+  {
+    "title": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It",
+    "authors": [
+      "Jay Desai",
+      "Fanyou Wu",
+      "Srinivasan H. Sengamedu"
+    ],
+    "source": "https://arxiv.org/abs/2612.04613",
+    "slug": "dont-over-engineer-it",
+    "date": "2026-12-02",
+    "venue": "Accepted at the AAAI 2027 Workshop on Agentic Software Engineering (AgenticSE) · Preprint",
+    "topics": "AI coding agents, software engineering, SWE-bench Verified, patch size, Over-Engineering Score, prompt engineering",
+    "description": "How much extra code do AI agents write? A SWE-bench study of patch size and a prompt that reduced the mean Over-Engineering Score by 40% across 14 models.",
+    "summary": "A coding agent can fix a bug and still leave a reviewer with hundreds of unrelated changes. We compare the size and location of agent edits with the human reference fix for 6,790 agent–task pairs on SWE-bench Verified. We then test a short instruction asking agents to limit their edits to the requested fix. Across 14 models from seven providers, the mean Over-Engineering Score fell by 40% on average. Most of the reduction came from edits to files the reference fix left untouched. The overall change in the proportion of issues resolved was not statistically significant.",
+    "arxiv": "2612.04613",
+    "doi": "10.48550/arXiv.2612.04613",
+    "version": "2026-12-16"
+  },
+  {
+    "title": "Enhancing Fact Verification with Causal Knowledge Graphs and Transformer-Based Retrieval for Deductive Reasoning",
+    "authors": [
+      "Fiona Anting Tan",
+      "Jay Desai",
+      "Srinivasan H. Sengamedu"
+    ],
+    "source": "https://aclanthology.org/2024.fever-1.20/",
+    "slug": "causal-fact-verification",
+    "date": "2024-11-15",
+    "venue": "Seventh FEVER Workshop at EMNLP · Oral presentation · pp. 151–169",
+    "topics": "fact verification, causal knowledge graphs, deductive reasoning, retrieval-augmented generation, accident investigation",
+    "description": "How can a language model check causal claims in accident reports? This FEVER paper combines a causal graph with transformer-based evidence retrieval.",
+    "summary": "Accident reports often describe a sequence of events without spelling out every causal link. We study how a language model can check a claim about the cause of an accident using that evidence. The model first extracts cause-and-effect relationships from text to build a graph. A RoBERTa-based graph network then selects relevant nodes. Giving the language model the resulting chains of evidence improves its causal deduction on the accident investigation task.",
+    "doi": "10.18653/v1/2024.fever-1.20",
+    "book": "Proceedings of the Seventh Fact Extraction and VERification Workshop (FEVER)",
+    "pages": "151-169",
+    "publisher": "Association for Computational Linguistics"
+  },
+  {
+    "title": "HR-Agent: A Task-Oriented Dialogue (TOD) LLM Agent Tailored for HR Applications",
+    "authors": [
+      "Weijie Xu",
+      "Jay Desai",
+      "Fanyou Wu",
+      "Josef Valvoda",
+      "Srinivasan H. Sengamedu"
+    ],
+    "source": "https://arxiv.org/abs/2410.11239",
+    "slug": "hr-agent",
+    "date": "2024-10-15",
+    "venue": "arXiv preprint",
+    "topics": "task-oriented dialogue, language models, HR automation, conversational agents",
+    "description": "HR-Agent uses language models to prepare dialogue workflows for tasks such as access requests while keeping live conversations out of the model at inference.",
+    "summary": "A system that helps someone file a claim or request access needs to collect specific information over several turns. Those exchanges may contain personal details. HR-Agent uses a language model to help prepare task-oriented conversations in advance. At runtime the dialogue system guides users through the required steps without sending their live conversation to the language model. The paper describes how this separation works for repetitive HR tasks.",
+    "arxiv": "2410.11239",
+    "doi": "10.48550/arXiv.2410.11239"
+  },
+  {
+    "title": "LOLAMEME: Logic, Language, Memory, Mechanistic Framework",
+    "authors": [
+      "Jay Desai",
+      "Xiaobo Guo",
+      "Srinivasan H. Sengamedu"
+    ],
+    "source": "https://arxiv.org/abs/2406.02592",
+    "slug": "lolameme",
+    "date": "2024-05-31",
+    "venue": "arXiv preprint",
+    "topics": "mechanistic interpretability, language modeling, logical reasoning, memory, GPT-2, Hyena",
+    "description": "LOLAMEME uses two synthetic languages to study how GPT-2, Hyena and the hybrid THEX model handle logic, memory and hidden structure.",
+    "summary": "Different language models can make similar predictions while relying on very different information. LOLAMEME introduces two controlled languages, LoLa and MeMe, that let researchers vary the logical relationships, memory requirements and underlying structure of a sequence. We compare GPT-2 and Hyena with THEX, a hybrid architecture. The hybrid performs better on a subset of the tasks, illustrating how the choice of test changes the comparison between architectures.",
+    "arxiv": "2406.02592",
+    "doi": "10.48550/arXiv.2406.02592"
+  },
+  {
+    "title": "JADS: A Framework for Self-supervised Joint Aspect Discovery and Summarization",
+    "authors": [
+      "Xiaobo Guo",
+      "Jay Desai",
+      "Srinivasan H. Sengamedu"
+    ],
+    "source": "https://arxiv.org/abs/2405.18642",
+    "slug": "jads",
+    "date": "2024-05-28",
+    "venue": "arXiv preprint · Equal contribution by the first two authors",
+    "topics": "multi-document summarization, aspect discovery, self-supervised learning, topic discovery",
+    "description": "JADS learns to find topics and summarize them jointly using sentences mixed from different documents and their existing summaries.",
+    "summary": "A collection of documents can cover several topics whose names are unknown in advance. JADS learns to discover those topics and produce a separate summary for each in one step. To create training examples, we mix sentences from several articles and use their original summaries as targets. The model learns to recover which ideas belong together without a predefined list of aspects. In the reported experiments, it improves on methods that cluster sentences before summarizing them.",
+    "arxiv": "2405.18642",
+    "doi": "10.48550/arXiv.2405.18642"
+  },
+  {
+    "title": "S2vNTM: Semi-supervised vMF Neural Topic Modeling",
+    "authors": [
+      "Weijie Xu",
+      "Jay Desai",
+      "Srinivasan Sengamedu",
+      "Xiaoyu Jiang",
+      "Francis Iannacci"
+    ],
+    "source": "https://pml4dc.github.io/iclr2023/pdf/PML4DC_ICLR2023_30.pdf",
+    "slug": "s2vntm",
+    "date": "2023-05-05",
+    "venue": "PML4DC Workshop at ICLR",
+    "topics": "semi-supervised learning, neural topic modeling, seed keywords, text classification, von Mises–Fisher distribution",
+    "description": "S2vNTM studies how a small set of seed keywords can guide a neural topic model for text classification with limited training resources.",
+    "summary": "A domain expert may be able to suggest a handful of keywords for each topic even when labeled documents are scarce. S2vNTM uses these seeds to identify topics and refine the words associated with each one. We evaluate the method on text classification tasks with limited keyword supervision. Across the datasets studied, it improves classification accuracy over the semi-supervised topic models in the comparison and runs at least twice as fast as the baselines.",
+    "arxiv": "2307.04804",
+    "book": "Workshop on Practical Machine Learning for Developing Countries (PML4DC) at ICLR 2023"
+  },
+  {
+    "title": "KDSTM: Neural Semi-supervised Topic Modeling with Knowledge Distillation",
+    "authors": [
+      "Weijie Xu",
+      "Xiaoyu Jiang",
+      "Jay Desai",
+      "Bin Han",
+      "Fuqin Yan",
+      "Francis Iannacci"
+    ],
+    "source": "https://pml4dc.github.io/iclr2022/pdf/PML4DC_ICLR2022_11.pdf",
+    "slug": "kdstm",
+    "date": "2022",
+    "venue": "PML4DC Workshop at ICLR",
+    "topics": "knowledge distillation, semi-supervised topic modeling, text classification, resource-efficient learning",
+    "description": "KDSTM combines knowledge distillation and topic modeling to classify documents with few labels and no pretrained embeddings.",
+    "summary": "How much labeled data does a topic model need to classify documents? KDSTM uses knowledge distillation to connect patterns learned from text with the categories represented in a small labeled set. Training does not require pretrained word embeddings. In the reported comparisons, KDSTM improves on supervised topic models in accuracy, robustness and efficiency, with classification performance similar to the weakly supervised classifiers tested.",
+    "arxiv": "2307.01878",
+    "book": "Workshop on Practical Machine Learning for Developing Countries (PML4DC) at ICLR 2022"
+  },
+  {
+    "title": "Attention-based Region of Interest (ROI) Detection for Speech Emotion Recognition",
+    "authors": [
+      "Jay Desai",
+      "Houwei Cao",
+      "Ravi Shah"
+    ],
+    "source": "https://arxiv.org/abs/2203.03428",
+    "slug": "speech-emotion-recognition",
+    "date": "2022-03-03",
+    "venue": "arXiv preprint",
+    "topics": "speech emotion recognition, attention, recurrent neural networks, multimodal learning",
+    "description": "An attention-based approach finds the moments in audio and video that carry cues to a speaker’s emotion and compares those regions across modalities.",
+    "summary": "A single emotion label for an entire utterance can conceal short changes in a speaker’s voice or facial expression. We use attention in recurrent neural networks to locate the moments that contribute most to a prediction. We compare the intervals selected from audio and video and evaluate how well the models recognize six emotions. This analysis lets us examine when the two signals carry emotional information within a clip.",
+    "arxiv": "2203.03428",
+    "doi": "10.48550/arXiv.2203.03428"
+  },
+  {
+    "title": "Smartphone-Based Obstacle Detection for Visually Impaired People",
+    "authors": [
+      "Samir Patel",
+      "Amit Kumar",
+      "Pradeep Yadav",
+      "Jay Desai",
+      "Dipali Patil"
+    ],
+    "source": "https://doi.org/10.1109/ICIIECS.2017.8275916",
+    "slug": "smartphone-obstacle-detection",
+    "date": "2017-03",
+    "venue": "IEEE International Conference on Innovations in Information, Embedded and Communication Systems (ICIIECS) · pp. 1–3",
+    "topics": "assistive technology, obstacle detection, computer vision, ultrasonic sensing, accessible navigation",
+    "description": "A smartphone-based assistive system pairs ultrasonic distance measurements with camera-based object recognition and audio and vibration feedback.",
+    "summary": "A person walking in an unfamiliar place may need to know both what lies ahead and how close it is. This paper describes a smartphone-based system that combines an ultrasonic sensor for distance with a camera for object recognition. It communicates nearby obstacles through sound and vibration, varying the intensity of the feedback with distance.",
+    "doi": "10.1109/ICIIECS.2017.8275916",
+    "book": "2017 International Conference on Innovations in Information, Embedded and Communication Systems (ICIIECS)",
+    "pages": "1-3",
+    "publisher": "IEEE"
+  }
+]

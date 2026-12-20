@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LOLAMEME: Logic, Language, Memory, Mechanistic Framework · Jay Desai</title>
+    <meta name="description" content="LOLAMEME uses two synthetic languages to study how GPT-2, Hyena and the hybrid THEX model handle logic, memory and hidden structure.">
+    <link rel="canonical" href="https://djaym7.com/papers/lolameme/">
+    <link rel="alternate" type="application/x-bibtex" href="https://djaym7.com/papers/lolameme/citation.bib">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="LOLAMEME: Logic, Language, Memory, Mechanistic Framework">
+    <meta property="og:description" content="LOLAMEME uses two synthetic languages to study how GPT-2, Hyena and the hybrid THEX model handle logic, memory and hidden structure.">
+    <meta property="og:url" content="https://djaym7.com/papers/lolameme/">
+    <meta name="twitter:card" content="summary">
+    <meta name="citation_title" content="LOLAMEME: Logic, Language, Memory, Mechanistic Framework">
+    <meta name="citation_author" content="Jay Desai">
+    <meta name="citation_author" content="Xiaobo Guo">
+    <meta name="citation_author" content="Srinivasan H. Sengamedu">
+    <meta name="citation_publication_date" content="2024/05/31">
+    <meta name="citation_abstract_html_url" content="https://djaym7.com/papers/lolameme/">
+    <meta name="citation_language" content="en">
+    <meta name="citation_doi" content="10.48550/arXiv.2406.02592">
+    <meta name="citation_arxiv_id" content="2406.02592">
+    <link rel="alternate" type="application/pdf" href="https://arxiv.org/pdf/2406.02592">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://djaym7.com/papers/lolameme/#paper",
+  "url": "https://djaym7.com/papers/lolameme/",
+  "mainEntityOfPage": "https://djaym7.com/papers/lolameme/",
+  "name": "LOLAMEME: Logic, Language, Memory, Mechanistic Framework",
+  "headline": "LOLAMEME: Logic, Language, Memory, Mechanistic Framework",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://djaym7.com/#jay-desai",
+      "name": "Jay Desai",
+      "url": "https://djaym7.com/",
+      "image": "https://djaym7.com/dp.jpeg",
+      "jobTitle": "Senior Applied Scientist",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Amazon"
+      },
+      "sameAs": [
+        "https://scholar.google.com/citations?user=4e4eGucAAAAJ",
+        "https://github.com/djaym7",
+        "https://linkedin.com/in/djaym7"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaobo Guo"
+    },
+    {
+      "@type": "Person",
+      "name": "Srinivasan H. Sengamedu"
+    }
+  ],
+  "datePublished": "2024-05-31",
+  "inLanguage": "en",
+  "description": "LOLAMEME uses two synthetic languages to study how GPT-2, Hyena and the hybrid THEX model handle logic, memory and hidden structure.",
+  "keywords": [
+    "mechanistic interpretability",
+    "language modeling",
+    "logical reasoning",
+    "memory",
+    "GPT-2",
+    "Hyena"
+  ],
+  "sameAs": [
+    "https://arxiv.org/abs/2406.02592",
+    "https://doi.org/10.48550/arXiv.2406.02592"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.48550/arXiv.2406.02592"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2406.02592"
+  }
+}
+</script>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body id="top">
+    <a class="skip-link" href="#paper">Skip to paper</a>
+    <nav class="top-nav">
+        <div class="nav-container">
+            <a href="/" class="nav-name">Jay Desai</a>
+            <div class="nav-links">
+                <a href="/#publications">Papers</a>
+                <a href="/#patents">Patents</a>
+                <a href="/#experience">Experience</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Dark mode" aria-pressed="false">
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <main class="paper-page">
+        <article id="paper">
+            <header>
+                <p class="paper-date">Paper · 2024-05-31</p>
+                <h1>LOLAMEME: Logic, Language, Memory, Mechanistic Framework</h1>
+                <p class="citation_author">Jay Desai, Xiaobo Guo, Srinivasan H. Sengamedu</p>
+                <p class="venue">arXiv preprint</p>
+            </header>
+            <nav class="paper-links" aria-label="Read and cite"><a href="https://arxiv.org/abs/2406.02592">arXiv:2406.02592</a> <a href="https://arxiv.org/pdf/2406.02592">Full paper (PDF)</a> <a href="#cite">Cite this paper</a></nav>
+            <section id="summary">
+                <h2>Research summary</h2>
+                <p>Different language models can make similar predictions while relying on very different information. LOLAMEME introduces two controlled languages, LoLa and MeMe, that let researchers vary the logical relationships, memory requirements and underlying structure of a sequence. We compare GPT-2 and Hyena with THEX, a hybrid architecture. The hybrid performs better on a subset of the tasks, illustrating how the choice of test changes the comparison between architectures.</p>
+            </section>
+
+            <section id="cite">
+                <h2>Cite this paper</h2>
+                <p class="identifier">DOI <a href="https://doi.org/10.48550/arXiv.2406.02592">10.48550/arXiv.2406.02592</a></p>
+                <pre><code>@misc{lolameme,
+  title = {{LOLAMEME: Logic, Language, Memory, Mechanistic Framework}},
+  author = {Jay Desai and Xiaobo Guo and Srinivasan H. Sengamedu},
+  year = {2024},
+  eprint = {2406.02592},
+  archivePrefix = {arXiv},
+  doi = {10.48550/arXiv.2406.02592},
+  url = {https://arxiv.org/abs/2406.02592}
+}</code></pre>
+                <div class="paper-links">
+                    <a href="citation.bib" download="lolameme.bib">Download BibTeX</a>
+                    <a href="/publications.json" download>All papers (CSL JSON)</a>
+                </div>
+            </section>
+        </article>
+        <footer><a href="/#publications">← All papers by Jay Desai</a></footer>
+    </main>
+    <script>
+        (function () {
+            const button = document.getElementById('themeToggle');
+            const html = document.documentElement;
+            function applyTheme(dark) {
+                html.dataset.theme = dark ? 'dark' : 'light';
+                button.setAttribute('aria-pressed', String(dark));
+            }
+            let stored;
+            try { stored = localStorage.getItem('theme'); } catch {}
+            applyTheme(stored ? stored === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches);
+            button.addEventListener('click', function () {
+                applyTheme(html.dataset.theme !== 'dark');
+                try { localStorage.setItem('theme', html.dataset.theme); } catch {}
+            });
+        })();
+    </script>
+</body>
+</html>

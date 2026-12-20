@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HR-Agent: A Task-Oriented Dialogue (TOD) LLM Agent Tailored for HR Applications · Jay Desai</title>
+    <meta name="description" content="HR-Agent uses language models to prepare dialogue workflows for tasks such as access requests while keeping live conversations out of the model at inference.">
+    <link rel="canonical" href="https://djaym7.com/papers/hr-agent/">
+    <link rel="alternate" type="application/x-bibtex" href="https://djaym7.com/papers/hr-agent/citation.bib">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="HR-Agent: A Task-Oriented Dialogue (TOD) LLM Agent Tailored for HR Applications">
+    <meta property="og:description" content="HR-Agent uses language models to prepare dialogue workflows for tasks such as access requests while keeping live conversations out of the model at inference.">
+    <meta property="og:url" content="https://djaym7.com/papers/hr-agent/">
+    <meta name="twitter:card" content="summary">
+    <meta name="citation_title" content="HR-Agent: A Task-Oriented Dialogue (TOD) LLM Agent Tailored for HR Applications">
+    <meta name="citation_author" content="Weijie Xu">
+    <meta name="citation_author" content="Jay Desai">
+    <meta name="citation_author" content="Fanyou Wu">
+    <meta name="citation_author" content="Josef Valvoda">
+    <meta name="citation_author" content="Srinivasan H. Sengamedu">
+    <meta name="citation_publication_date" content="2024/10/15">
+    <meta name="citation_abstract_html_url" content="https://djaym7.com/papers/hr-agent/">
+    <meta name="citation_language" content="en">
+    <meta name="citation_doi" content="10.48550/arXiv.2410.11239">
+    <meta name="citation_arxiv_id" content="2410.11239">
+    <link rel="alternate" type="application/pdf" href="https://arxiv.org/pdf/2410.11239">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://djaym7.com/papers/hr-agent/#paper",
+  "url": "https://djaym7.com/papers/hr-agent/",
+  "mainEntityOfPage": "https://djaym7.com/papers/hr-agent/",
+  "name": "HR-Agent: A Task-Oriented Dialogue (TOD) LLM Agent Tailored for HR Applications",
+  "headline": "HR-Agent: A Task-Oriented Dialogue (TOD) LLM Agent Tailored for HR Applications",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Weijie Xu"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://djaym7.com/#jay-desai",
+      "name": "Jay Desai",
+      "url": "https://djaym7.com/",
+      "image": "https://djaym7.com/dp.jpeg",
+      "jobTitle": "Senior Applied Scientist",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Amazon"
+      },
+      "sameAs": [
+        "https://scholar.google.com/citations?user=4e4eGucAAAAJ",
+        "https://github.com/djaym7",
+        "https://linkedin.com/in/djaym7"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Fanyou Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Josef Valvoda"
+    },
+    {
+      "@type": "Person",
+      "name": "Srinivasan H. Sengamedu"
+    }
+  ],
+  "datePublished": "2024-10-15",
+  "inLanguage": "en",
+  "description": "HR-Agent uses language models to prepare dialogue workflows for tasks such as access requests while keeping live conversations out of the model at inference.",
+  "keywords": [
+    "task-oriented dialogue",
+    "language models",
+    "HR automation",
+    "conversational agents"
+  ],
+  "sameAs": [
+    "https://arxiv.org/abs/2410.11239",
+    "https://doi.org/10.48550/arXiv.2410.11239"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.48550/arXiv.2410.11239"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2410.11239"
+  }
+}
+</script>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body id="top">
+    <a class="skip-link" href="#paper">Skip to paper</a>
+    <nav class="top-nav">
+        <div class="nav-container">
+            <a href="/" class="nav-name">Jay Desai</a>
+            <div class="nav-links">
+                <a href="/#publications">Papers</a>
+                <a href="/#patents">Patents</a>
+                <a href="/#experience">Experience</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Dark mode" aria-pressed="false">
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <main class="paper-page">
+        <article id="paper">
+            <header>
+                <p class="paper-date">Paper · 2024-10-15</p>
+                <h1>HR-Agent: A Task-Oriented Dialogue (TOD) LLM Agent Tailored for HR Applications</h1>
+                <p class="citation_author">Weijie Xu, Jay Desai, Fanyou Wu, Josef Valvoda, Srinivasan H. Sengamedu</p>
+                <p class="venue">arXiv preprint</p>
+            </header>
+            <nav class="paper-links" aria-label="Read and cite"><a href="https://arxiv.org/abs/2410.11239">arXiv:2410.11239</a> <a href="https://arxiv.org/pdf/2410.11239">Full paper (PDF)</a> <a href="#cite">Cite this paper</a></nav>
+            <section id="summary">
+                <h2>Research summary</h2>
+                <p>A system that helps someone file a claim or request access needs to collect specific information over several turns. Those exchanges may contain personal details. HR-Agent uses a language model to help prepare task-oriented conversations in advance. At runtime the dialogue system guides users through the required steps without sending their live conversation to the language model. The paper describes how this separation works for repetitive HR tasks.</p>
+            </section>
+
+            <section id="cite">
+                <h2>Cite this paper</h2>
+                <p class="identifier">DOI <a href="https://doi.org/10.48550/arXiv.2410.11239">10.48550/arXiv.2410.11239</a></p>
+                <pre><code>@misc{hr-agent,
+  title = {{HR-Agent: A Task-Oriented Dialogue (TOD) LLM Agent Tailored for HR Applications}},
+  author = {Weijie Xu and Jay Desai and Fanyou Wu and Josef Valvoda and Srinivasan H. Sengamedu},
+  year = {2024},
+  eprint = {2410.11239},
+  archivePrefix = {arXiv},
+  doi = {10.48550/arXiv.2410.11239},
+  url = {https://arxiv.org/abs/2410.11239}
+}</code></pre>
+                <div class="paper-links">
+                    <a href="citation.bib" download="hr-agent.bib">Download BibTeX</a>
+                    <a href="/publications.json" download>All papers (CSL JSON)</a>
+                </div>
+            </section>
+        </article>
+        <footer><a href="/#publications">← All papers by Jay Desai</a></footer>
+    </main>
+    <script>
+        (function () {
+            const button = document.getElementById('themeToggle');
+            const html = document.documentElement;
+            function applyTheme(dark) {
+                html.dataset.theme = dark ? 'dark' : 'light';
+                button.setAttribute('aria-pressed', String(dark));
+            }
+            let stored;
+            try { stored = localStorage.getItem('theme'); } catch {}
+            applyTheme(stored ? stored === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches);
+            button.addEventListener('click', function () {
+                applyTheme(html.dataset.theme !== 'dark');
+                try { localStorage.setItem('theme', html.dataset.theme); } catch {}
+            });
+        })();
+    </script>
+</body>
+</html>
