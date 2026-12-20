@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>$title · $display · Jay Desai</title>
+    <meta name="description" content="$description">
+    <link rel="canonical" href="$url">
+    <link rel="alternate" type="application/x-bibtex" href="${url}citation.bib">
+    <link rel="alternate" type="application/pdf" href="$pdf">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="$title · $display">
+    <meta property="og:description" content="$description">
+    <meta property="og:url" content="$url">
+    <meta name="twitter:card" content="summary">
+    $metadata
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body id="top">
+    <a class="skip-link" href="#patent">Skip to patent</a>
+    $nav
+    <main class="paper-page">
+        <article id="patent">
+            <header>
+                <p class="paper-date">US patent · $display</p>
+                <h1>$title</h1>
+                <p class="citation_author">$inventors</p>
+                <p class="venue">Granted $issued · $assignee</p>
+            </header>
+            <nav class="paper-links" aria-label="Read and cite">
+                <a href="$source">Google Patents</a>
+                <a href="$pdf">Full patent (PDF)</a>
+                <a href="#cite">Cite this patent</a>
+            </nav>
+            <section id="summary">
+                <h2>How the system detects a safety hazard</h2>
+                <p>$summary</p>
+                <h2>Example of a floor-zone rule</h2>
+                <p>$example</p>
+                <p class="source-note">Read <a href="$source#CLM-00001">claim 1</a> for the steps of the method.</p>
+            </section>
+            <section id="record">
+                <h2>Patent record</h2>
+                <dl class="exp-list">
+                    <div class="exp-item"><dt class="exp-date">Publication</dt><dd>$number</dd></div>
+                    <div class="exp-item"><dt class="exp-date">US application</dt><dd>$application</dd></div>
+                    <div class="exp-item"><dt class="exp-date">Filed</dt><dd>$filing</dd></div>
+                    <div class="exp-item"><dt class="exp-date">Granted</dt><dd>$issued</dd></div>
+                    <div class="exp-item"><dt class="exp-date">Assignee</dt><dd>$assignee</dd></div>
+                </dl>
+                <p class="source-note section-note"><a href="$source#citedBy">View later patent documents that cite this grant</a></p>
+            </section>
+            <section id="cite">
+                <h2>Cite this patent</h2>
+                <pre><code>$bib</code></pre>
+                <div class="paper-links">
+                    <a href="citation.bib" download="$slug.bib">Download BibTeX</a>
+                    <a href="citation.json" download="$slug.json">Download CSL JSON</a>
+                </div>
+            </section>
+            $related
+        </article>
+        <footer><a href="/#patents">← Patents by Jay Desai</a></footer>
+    </main>
+    $theme
+</body>
+</html>

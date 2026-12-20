@@ -124,7 +124,11 @@
                 <h2>Research summary</h2>
                 <p>A system that helps someone file a claim or request access needs to collect specific information over several turns. Those exchanges may contain personal details. HR-Agent uses a language model to help prepare task-oriented conversations in advance. At runtime the dialogue system guides users through the required steps without sending their live conversation to the language model. The paper describes how this separation works for repetitive HR tasks.</p>
             </section>
-
+            <section id="results">
+                <h2>Tracking the user’s goal across a conversation</h2>
+                <p>Joint goal accuracy gives credit only when the system gets the entire dialogue state right. On HR-MultiWOZ, HR-Agent scored 20.47 on that measure, compared with 18.89 for TransferQA with DeBERTa. The order reversed on average goal accuracy, where the two systems scored 55.38 and 55.61 respectively.</p>
+                <p class="source-note">See <a href="https://arxiv.org/pdf/2410.11239#page=5">Table 3</a> for details.</p>
+            </section>
             <section id="cite">
                 <h2>Cite this paper</h2>
                 <p class="identifier">DOI <a href="https://doi.org/10.48550/arXiv.2410.11239">10.48550/arXiv.2410.11239</a></p>
@@ -139,9 +143,10 @@
 }</code></pre>
                 <div class="paper-links">
                     <a href="citation.bib" download="hr-agent.bib">Download BibTeX</a>
-                    <a href="/publications.json" download>All papers (CSL JSON)</a>
+                    <a href="citation.json" download="hr-agent.json">Download CSL JSON</a>
                 </div>
             </section>
+            <section id="related"><h2>Related work</h2><ul><li><a href="/papers/dont-over-engineer-it/">Don&#x27;t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It</a></li><li><a href="/papers/jads/">JADS: A Framework for Self-supervised Joint Aspect Discovery and Summarization</a></li></ul></section>
         </article>
         <footer><a href="/#publications">← All papers by Jay Desai</a></footer>
     </main>

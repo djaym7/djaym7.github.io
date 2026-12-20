@@ -121,7 +121,11 @@
                 <h2>Research summary</h2>
                 <p>Accident reports often describe a sequence of events without spelling out every causal link. We study how a language model can check a claim about the cause of an accident using that evidence. The model first extracts cause-and-effect relationships from text to build a graph. A RoBERTa-based graph network then selects relevant nodes. Giving the language model the resulting chains of evidence improves its causal deduction on the accident investigation task.</p>
             </section>
-
+            <section id="results">
+                <h2>Does retrieving a causal chain help?</h2>
+                <p>On the accident investigation task, Mistral Instruct scored 70.36 macro F1 without retrieval, 72.50 with semantic retrieval and 73.19 with RoTG. These figures are averages. Table 3 reports no statistically significant macro F1 difference against the baseline without retrieval.</p>
+                <p class="source-note">See <a href="https://aclanthology.org/2024.fever-1.20.pdf#page=6">Table 3</a> for details.</p>
+            </section>
             <section id="cite">
                 <h2>Cite this paper</h2>
                 <p class="identifier">DOI <a href="https://doi.org/10.18653/v1/2024.fever-1.20">10.18653/v1/2024.fever-1.20</a></p>
@@ -137,9 +141,10 @@
 }</code></pre>
                 <div class="paper-links">
                     <a href="citation.bib" download="causal-fact-verification.bib">Download BibTeX</a>
-                    <a href="/publications.json" download>All papers (CSL JSON)</a>
+                    <a href="citation.json" download="causal-fact-verification.json">Download CSL JSON</a>
                 </div>
             </section>
+            <section id="related"><h2>Related work</h2><ul><li><a href="/papers/lolameme/">LOLAMEME: Logic, Language, Memory, Mechanistic Framework</a></li><li><a href="/papers/jads/">JADS: A Framework for Self-supervised Joint Aspect Discovery and Summarization</a></li></ul></section>
         </article>
         <footer><a href="/#publications">← All papers by Jay Desai</a></footer>
     </main>

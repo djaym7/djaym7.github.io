@@ -1,0 +1,35 @@
+[
+  {
+    "id": "dont-over-engineer-it",
+    "type": "article",
+    "title": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It",
+    "author": [
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Fanyou",
+        "family": "Wu"
+      },
+      {
+        "given": "Srinivasan H.",
+        "family": "Sengamedu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2612.04613",
+    "keyword": "AI coding agents, software engineering, SWE-bench Verified, patch size, Over-Engineering Score, prompt engineering",
+    "DOI": "10.48550/arXiv.2612.04613",
+    "archive": "arXiv",
+    "archive_location": "2612.04613"
+  }
+]

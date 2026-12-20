@@ -308,3 +308,5 @@ a:hover { text-decoration: underline; }
 @media (max-width: 365px) {
     .nav-links a[href="/#experience"] { display: none; }
 }
+#related ul { padding-left: 1.2rem; }
+#related li + li { margin-top: 0.55rem; }

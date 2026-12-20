@@ -326,5 +326,51 @@
     "DOI": "10.1109/ICIIECS.2017.8275916",
     "page": "1-3",
     "publisher": "IEEE"
+  },
+  {
+    "id": "us11694437b1",
+    "type": "patent",
+    "title": "Computer Vision Based Safety Hazard Detection",
+    "number": "US11694437B1",
+    "authority": "United States Patent and Trademark Office",
+    "jurisdiction": "US",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          7,
+          4
+        ]
+      ]
+    },
+    "submitted": {
+      "date-parts": [
+        [
+          2021,
+          3,
+          4
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Jay Manishbhai",
+        "family": "Desai"
+      },
+      {
+        "given": "Santhosh",
+        "family": "Mani"
+      },
+      {
+        "given": "Bo",
+        "family": "Wang"
+      },
+      {
+        "given": "Kausic",
+        "family": "Gunasekar"
+      }
+    ],
+    "URL": "https://patents.google.com/patent/US11694437B1/en",
+    "keyword": "computer vision, workplace safety, object detection, floor zones, footprint estimation"
   }
 ]

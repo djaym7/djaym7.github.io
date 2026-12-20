@@ -127,7 +127,11 @@
                 <h2>Research summary</h2>
                 <p>How much labeled data does a topic model need to classify documents? KDSTM uses knowledge distillation to connect patterns learned from text with the categories represented in a small labeled set. Training does not require pretrained word embeddings. In the reported comparisons, KDSTM improves on supervised topic models in accuracy, robustness and efficiency, with classification performance similar to the weakly supervised classifiers tested.</p>
             </section>
-
+            <section id="results">
+                <h2>How long did training take?</h2>
+                <p>On AG News, KDSTM took 252.87 seconds to train, compared with 842.64 seconds for TAM and 888.61 for WestClass. The ordering changed on DBLP, where WestClass trained faster than KDSTM. These timings average ten runs on the authors’ hardware.</p>
+                <p class="source-note">See <a href="https://pml4dc.github.io/iclr2022/pdf/PML4DC_ICLR2022_11.pdf#page=10">Appendix B, Table 2</a> for details.</p>
+            </section>
             <section id="cite">
                 <h2>Cite this paper</h2>
 
@@ -140,9 +144,10 @@
 }</code></pre>
                 <div class="paper-links">
                     <a href="citation.bib" download="kdstm.bib">Download BibTeX</a>
-                    <a href="/publications.json" download>All papers (CSL JSON)</a>
+                    <a href="citation.json" download="kdstm.json">Download CSL JSON</a>
                 </div>
             </section>
+            <section id="related"><h2>Related work</h2><ul><li><a href="/papers/s2vntm/">S2vNTM: Semi-supervised vMF Neural Topic Modeling</a></li><li><a href="/papers/jads/">JADS: A Framework for Self-supervised Joint Aspect Discovery and Summarization</a></li></ul></section>
         </article>
         <footer><a href="/#publications">← All papers by Jay Desai</a></footer>
     </main>

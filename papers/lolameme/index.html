@@ -116,7 +116,11 @@
                 <h2>Research summary</h2>
                 <p>Different language models can make similar predictions while relying on very different information. LOLAMEME introduces two controlled languages, LoLa and MeMe, that let researchers vary the logical relationships, memory requirements and underlying structure of a sequence. We compare GPT-2 and Hyena with THEX, a hybrid architecture. The hybrid performs better on a subset of the tasks, illustrating how the choice of test changes the comparison between architectures.</p>
             </section>
-
+            <section id="results">
+                <h2>What happens when the model must remember a variable?</h2>
+                <p>In the LoLa experiment with global variables, THEX-12 achieved a mean exact match rate of 36.31%. Hyena achieved 14.32% and GPT-2 achieved 0.66%. Without global variables, all three scored below 1%. The difference between the two settings limits how broadly we can interpret the result.</p>
+                <p class="source-note">See <a href="https://arxiv.org/pdf/2406.02592#page=5">Table 1</a> for details.</p>
+            </section>
             <section id="cite">
                 <h2>Cite this paper</h2>
                 <p class="identifier">DOI <a href="https://doi.org/10.48550/arXiv.2406.02592">10.48550/arXiv.2406.02592</a></p>
@@ -131,9 +135,10 @@
 }</code></pre>
                 <div class="paper-links">
                     <a href="citation.bib" download="lolameme.bib">Download BibTeX</a>
-                    <a href="/publications.json" download>All papers (CSL JSON)</a>
+                    <a href="citation.json" download="lolameme.json">Download CSL JSON</a>
                 </div>
             </section>
+            <section id="related"><h2>Related work</h2><ul><li><a href="/papers/causal-fact-verification/">Enhancing Fact Verification with Causal Knowledge Graphs and Transformer-Based Retrieval for Deductive Reasoning</a></li><li><a href="/papers/dont-over-engineer-it/">Don&#x27;t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It</a></li></ul></section>
         </article>
         <footer><a href="/#publications">← All papers by Jay Desai</a></footer>
     </main>

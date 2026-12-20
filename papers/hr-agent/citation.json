@@ -1,0 +1,43 @@
+[
+  {
+    "id": "hr-agent",
+    "type": "article",
+    "title": "HR-Agent: A Task-Oriented Dialogue (TOD) LLM Agent Tailored for HR Applications",
+    "author": [
+      {
+        "given": "Weijie",
+        "family": "Xu"
+      },
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Fanyou",
+        "family": "Wu"
+      },
+      {
+        "given": "Josef",
+        "family": "Valvoda"
+      },
+      {
+        "given": "Srinivasan H.",
+        "family": "Sengamedu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          15
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2410.11239",
+    "keyword": "task-oriented dialogue, language models, HR automation, conversational agents",
+    "DOI": "10.48550/arXiv.2410.11239",
+    "archive": "arXiv",
+    "archive_location": "2410.11239"
+  }
+]

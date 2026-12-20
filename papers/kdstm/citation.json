@@ -1,0 +1,43 @@
+[
+  {
+    "id": "kdstm",
+    "type": "paper-conference",
+    "title": "KDSTM: Neural Semi-supervised Topic Modeling with Knowledge Distillation",
+    "author": [
+      {
+        "given": "Weijie",
+        "family": "Xu"
+      },
+      {
+        "given": "Xiaoyu",
+        "family": "Jiang"
+      },
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Bin",
+        "family": "Han"
+      },
+      {
+        "given": "Fuqin",
+        "family": "Yan"
+      },
+      {
+        "given": "Francis",
+        "family": "Iannacci"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "URL": "https://pml4dc.github.io/iclr2022/pdf/PML4DC_ICLR2022_11.pdf",
+    "keyword": "knowledge distillation, semi-supervised topic modeling, text classification, resource-efficient learning",
+    "container-title": "Workshop on Practical Machine Learning for Developing Countries (PML4DC) at ICLR 2022"
+  }
+]

@@ -123,7 +123,11 @@
                 <h2>Research summary</h2>
                 <p>A domain expert may be able to suggest a handful of keywords for each topic even when labeled documents are scarce. S2vNTM uses these seeds to identify topics and refine the words associated with each one. We evaluate the method on text classification tasks with limited keyword supervision. Across the datasets studied, it improves classification accuracy over the semi-supervised topic models in the comparison and runs at least twice as fast as the baselines.</p>
             </section>
-
+            <section id="results">
+                <h2>Classification with seed keywords</h2>
+                <p>Over ten runs, S2vNTM averaged 79.5% accuracy on AG News, 65.1% on R8 and 59.8% on DBLP. It led the three models on accuracy across all three datasets. On R8, another model scored higher on macro F1, which weights every class equally.</p>
+                <p class="source-note">See <a href="https://pml4dc.github.io/iclr2023/pdf/PML4DC_ICLR2023_30.pdf#page=4">Table 1</a> for details.</p>
+            </section>
             <section id="cite">
                 <h2>Cite this paper</h2>
 
@@ -136,9 +140,10 @@
 }</code></pre>
                 <div class="paper-links">
                     <a href="citation.bib" download="s2vntm.bib">Download BibTeX</a>
-                    <a href="/publications.json" download>All papers (CSL JSON)</a>
+                    <a href="citation.json" download="s2vntm.json">Download CSL JSON</a>
                 </div>
             </section>
+            <section id="related"><h2>Related work</h2><ul><li><a href="/papers/kdstm/">KDSTM: Neural Semi-supervised Topic Modeling with Knowledge Distillation</a></li><li><a href="/papers/jads/">JADS: A Framework for Self-supervised Joint Aspect Discovery and Summarization</a></li></ul></section>
         </article>
         <footer><a href="/#publications">← All papers by Jay Desai</a></footer>
     </main>

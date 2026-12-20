@@ -1,0 +1,35 @@
+[
+  {
+    "id": "lolameme",
+    "type": "article",
+    "title": "LOLAMEME: Logic, Language, Memory, Mechanistic Framework",
+    "author": [
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Xiaobo",
+        "family": "Guo"
+      },
+      {
+        "given": "Srinivasan H.",
+        "family": "Sengamedu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          5,
+          31
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2406.02592",
+    "keyword": "mechanistic interpretability, language modeling, logical reasoning, memory, GPT-2, Hyena",
+    "DOI": "10.48550/arXiv.2406.02592",
+    "archive": "arXiv",
+    "archive_location": "2406.02592"
+  }
+]

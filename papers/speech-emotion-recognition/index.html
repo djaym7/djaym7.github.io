@@ -114,7 +114,11 @@
                 <h2>Research summary</h2>
                 <p>A single emotion label for an entire utterance can conceal short changes in a speaker’s voice or facial expression. We use attention in recurrent neural networks to locate the moments that contribute most to a prediction. We compare the intervals selected from audio and video and evaluate how well the models recognize six emotions. This analysis lets us examine when the two signals carry emotional information within a clip.</p>
             </section>
-
+            <section id="results">
+                <h2>Which emotions were easier to recognize?</h2>
+                <p>The bidirectional LSTM with attention correctly classified 75.6% of the anger examples in the CREMA-D evaluation. For happiness, the unidirectional model with attention had the highest true positive rate at 62.7%. These are results for individual emotions. The experiment held out speakers when testing the models.</p>
+                <p class="source-note">See <a href="https://arxiv.org/pdf/2203.03428#page=4">Table II</a> for details.</p>
+            </section>
             <section id="cite">
                 <h2>Cite this paper</h2>
                 <p class="identifier">DOI <a href="https://doi.org/10.48550/arXiv.2203.03428">10.48550/arXiv.2203.03428</a></p>
@@ -129,9 +133,10 @@
 }</code></pre>
                 <div class="paper-links">
                     <a href="citation.bib" download="speech-emotion-recognition.bib">Download BibTeX</a>
-                    <a href="/publications.json" download>All papers (CSL JSON)</a>
+                    <a href="citation.json" download="speech-emotion-recognition.json">Download CSL JSON</a>
                 </div>
             </section>
+            <section id="related"><h2>Related work</h2><ul><li><a href="/papers/smartphone-obstacle-detection/">Smartphone-Based Obstacle Detection for Visually Impaired People</a></li></ul></section>
         </article>
         <footer><a href="/#publications">← All papers by Jay Desai</a></footer>
     </main>

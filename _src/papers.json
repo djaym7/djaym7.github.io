@@ -15,7 +15,11 @@
     "summary": "A coding agent can fix a bug and still leave a reviewer with hundreds of unrelated changes. We compare the size and location of agent edits with the human reference fix for 6,790 agent–task pairs on SWE-bench Verified. We then test a short instruction asking agents to limit their edits to the requested fix. Across 14 models from seven providers, the mean Over-Engineering Score fell by 40% on average. Most of the reduction came from edits to files the reference fix left untouched. The overall change in the proportion of issues resolved was not statistically significant.",
     "arxiv": "2612.04613",
     "doi": "10.48550/arXiv.2612.04613",
-    "version": "2026-12-16"
+    "version": "2026-12-16",
+    "related": [
+      "hr-agent",
+      "causal-fact-verification"
+    ]
   },
   {
     "title": "Enhancing Fact Verification with Causal Knowledge Graphs and Transformer-Based Retrieval for Deductive Reasoning",
@@ -34,7 +38,17 @@
     "doi": "10.18653/v1/2024.fever-1.20",
     "book": "Proceedings of the Seventh Fact Extraction and VERification Workshop (FEVER)",
     "pages": "151-169",
-    "publisher": "Association for Computational Linguistics"
+    "publisher": "Association for Computational Linguistics",
+    "detail": {
+      "heading": "Does retrieving a causal chain help?",
+      "text": "On the accident investigation task, Mistral Instruct scored 70.36 macro F1 without retrieval, 72.50 with semantic retrieval and 73.19 with RoTG. These figures are averages. Table 3 reports no statistically significant macro F1 difference against the baseline without retrieval.",
+      "page": 6,
+      "reference": "Table 3"
+    },
+    "related": [
+      "lolameme",
+      "jads"
+    ]
   },
   {
     "title": "HR-Agent: A Task-Oriented Dialogue (TOD) LLM Agent Tailored for HR Applications",
@@ -53,7 +67,17 @@
     "description": "HR-Agent uses language models to prepare dialogue workflows for tasks such as access requests while keeping live conversations out of the model at inference.",
     "summary": "A system that helps someone file a claim or request access needs to collect specific information over several turns. Those exchanges may contain personal details. HR-Agent uses a language model to help prepare task-oriented conversations in advance. At runtime the dialogue system guides users through the required steps without sending their live conversation to the language model. The paper describes how this separation works for repetitive HR tasks.",
     "arxiv": "2410.11239",
-    "doi": "10.48550/arXiv.2410.11239"
+    "doi": "10.48550/arXiv.2410.11239",
+    "detail": {
+      "heading": "Tracking the user’s goal across a conversation",
+      "text": "Joint goal accuracy gives credit only when the system gets the entire dialogue state right. On HR-MultiWOZ, HR-Agent scored 20.47 on that measure, compared with 18.89 for TransferQA with DeBERTa. The order reversed on average goal accuracy, where the two systems scored 55.38 and 55.61 respectively.",
+      "page": 5,
+      "reference": "Table 3"
+    },
+    "related": [
+      "dont-over-engineer-it",
+      "jads"
+    ]
   },
   {
     "title": "LOLAMEME: Logic, Language, Memory, Mechanistic Framework",
@@ -70,7 +94,17 @@
     "description": "LOLAMEME uses two synthetic languages to study how GPT-2, Hyena and the hybrid THEX model handle logic, memory and hidden structure.",
     "summary": "Different language models can make similar predictions while relying on very different information. LOLAMEME introduces two controlled languages, LoLa and MeMe, that let researchers vary the logical relationships, memory requirements and underlying structure of a sequence. We compare GPT-2 and Hyena with THEX, a hybrid architecture. The hybrid performs better on a subset of the tasks, illustrating how the choice of test changes the comparison between architectures.",
     "arxiv": "2406.02592",
-    "doi": "10.48550/arXiv.2406.02592"
+    "doi": "10.48550/arXiv.2406.02592",
+    "detail": {
+      "heading": "What happens when the model must remember a variable?",
+      "text": "In the LoLa experiment with global variables, THEX-12 achieved a mean exact match rate of 36.31%. Hyena achieved 14.32% and GPT-2 achieved 0.66%. Without global variables, all three scored below 1%. The difference between the two settings limits how broadly we can interpret the result.",
+      "page": 5,
+      "reference": "Table 1"
+    },
+    "related": [
+      "causal-fact-verification",
+      "dont-over-engineer-it"
+    ]
   },
   {
     "title": "JADS: A Framework for Self-supervised Joint Aspect Discovery and Summarization",
@@ -87,7 +121,17 @@
     "description": "JADS learns to find topics and summarize them jointly using sentences mixed from different documents and their existing summaries.",
     "summary": "A collection of documents can cover several topics whose names are unknown in advance. JADS learns to discover those topics and produce a separate summary for each in one step. To create training examples, we mix sentences from several articles and use their original summaries as targets. The model learns to recover which ideas belong together without a predefined list of aspects. In the reported experiments, it improves on methods that cluster sentences before summarizing them.",
     "arxiv": "2405.18642",
-    "doi": "10.48550/arXiv.2405.18642"
+    "doi": "10.48550/arXiv.2405.18642",
+    "detail": {
+      "heading": "How does the number of source articles affect the summary?",
+      "text": "When sentences from four articles were shuffled together, JADS scored 36.38 on ROUGE-1, compared with 23.27 for the two-step baseline. With two articles, the corresponding scores were 38.51 and 34.93. The gap widened as the input included more articles in this experiment. ROUGE-1 measures word overlap with the reference summaries.",
+      "page": 6,
+      "reference": "Table 2"
+    },
+    "related": [
+      "s2vntm",
+      "kdstm"
+    ]
   },
   {
     "title": "S2vNTM: Semi-supervised vMF Neural Topic Modeling",
@@ -106,7 +150,17 @@
     "description": "S2vNTM studies how a small set of seed keywords can guide a neural topic model for text classification with limited training resources.",
     "summary": "A domain expert may be able to suggest a handful of keywords for each topic even when labeled documents are scarce. S2vNTM uses these seeds to identify topics and refine the words associated with each one. We evaluate the method on text classification tasks with limited keyword supervision. Across the datasets studied, it improves classification accuracy over the semi-supervised topic models in the comparison and runs at least twice as fast as the baselines.",
     "arxiv": "2307.04804",
-    "book": "Workshop on Practical Machine Learning for Developing Countries (PML4DC) at ICLR 2023"
+    "book": "Workshop on Practical Machine Learning for Developing Countries (PML4DC) at ICLR 2023",
+    "detail": {
+      "heading": "Classification with seed keywords",
+      "text": "Over ten runs, S2vNTM averaged 79.5% accuracy on AG News, 65.1% on R8 and 59.8% on DBLP. It led the three models on accuracy across all three datasets. On R8, another model scored higher on macro F1, which weights every class equally.",
+      "page": 4,
+      "reference": "Table 1"
+    },
+    "related": [
+      "kdstm",
+      "jads"
+    ]
   },
   {
     "title": "KDSTM: Neural Semi-supervised Topic Modeling with Knowledge Distillation",
@@ -126,7 +180,17 @@
     "description": "KDSTM combines knowledge distillation and topic modeling to classify documents with few labels and no pretrained embeddings.",
     "summary": "How much labeled data does a topic model need to classify documents? KDSTM uses knowledge distillation to connect patterns learned from text with the categories represented in a small labeled set. Training does not require pretrained word embeddings. In the reported comparisons, KDSTM improves on supervised topic models in accuracy, robustness and efficiency, with classification performance similar to the weakly supervised classifiers tested.",
     "arxiv": "2307.01878",
-    "book": "Workshop on Practical Machine Learning for Developing Countries (PML4DC) at ICLR 2022"
+    "book": "Workshop on Practical Machine Learning for Developing Countries (PML4DC) at ICLR 2022",
+    "detail": {
+      "heading": "How long did training take?",
+      "text": "On AG News, KDSTM took 252.87 seconds to train, compared with 842.64 seconds for TAM and 888.61 for WestClass. The ordering changed on DBLP, where WestClass trained faster than KDSTM. These timings average ten runs on the authors’ hardware.",
+      "page": 10,
+      "reference": "Appendix B, Table 2"
+    },
+    "related": [
+      "s2vntm",
+      "jads"
+    ]
   },
   {
     "title": "Attention-based Region of Interest (ROI) Detection for Speech Emotion Recognition",
@@ -143,7 +207,16 @@
     "description": "An attention-based approach finds the moments in audio and video that carry cues to a speaker’s emotion and compares those regions across modalities.",
     "summary": "A single emotion label for an entire utterance can conceal short changes in a speaker’s voice or facial expression. We use attention in recurrent neural networks to locate the moments that contribute most to a prediction. We compare the intervals selected from audio and video and evaluate how well the models recognize six emotions. This analysis lets us examine when the two signals carry emotional information within a clip.",
     "arxiv": "2203.03428",
-    "doi": "10.48550/arXiv.2203.03428"
+    "doi": "10.48550/arXiv.2203.03428",
+    "detail": {
+      "heading": "Which emotions were easier to recognize?",
+      "text": "The bidirectional LSTM with attention correctly classified 75.6% of the anger examples in the CREMA-D evaluation. For happiness, the unidirectional model with attention had the highest true positive rate at 62.7%. These are results for individual emotions. The experiment held out speakers when testing the models.",
+      "page": 4,
+      "reference": "Table II"
+    },
+    "related": [
+      "smartphone-obstacle-detection"
+    ]
   },
   {
     "title": "Smartphone-Based Obstacle Detection for Visually Impaired People",
@@ -164,6 +237,16 @@
     "doi": "10.1109/ICIIECS.2017.8275916",
     "book": "2017 International Conference on Innovations in Information, Embedded and Communication Systems (ICIIECS)",
     "pages": "1-3",
-    "publisher": "IEEE"
+    "publisher": "IEEE",
+    "detail": {
+      "heading": "How does the phone communicate distance?",
+      "text": "The ultrasonic sensor estimates how far away an obstacle is. A camera supplies an image for object recognition. The system uses sound and vibration to communicate the obstacle’s proximity, changing the strength of the feedback as the distance changes.",
+      "page": null,
+      "reference": "IEEE conference record"
+    },
+    "related": [
+      "us11694437b1",
+      "speech-emotion-recognition"
+    ]
   }
 ]

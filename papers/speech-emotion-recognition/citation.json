@@ -1,0 +1,35 @@
+[
+  {
+    "id": "speech-emotion-recognition",
+    "type": "article",
+    "title": "Attention-based Region of Interest (ROI) Detection for Speech Emotion Recognition",
+    "author": [
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Houwei",
+        "family": "Cao"
+      },
+      {
+        "given": "Ravi",
+        "family": "Shah"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          3,
+          3
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2203.03428",
+    "keyword": "speech emotion recognition, attention, recurrent neural networks, multimodal learning",
+    "DOI": "10.48550/arXiv.2203.03428",
+    "archive": "arXiv",
+    "archive_location": "2203.03428"
+  }
+]

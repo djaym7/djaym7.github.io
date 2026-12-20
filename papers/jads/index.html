@@ -114,7 +114,11 @@
                 <h2>Research summary</h2>
                 <p>A collection of documents can cover several topics whose names are unknown in advance. JADS learns to discover those topics and produce a separate summary for each in one step. To create training examples, we mix sentences from several articles and use their original summaries as targets. The model learns to recover which ideas belong together without a predefined list of aspects. In the reported experiments, it improves on methods that cluster sentences before summarizing them.</p>
             </section>
-
+            <section id="results">
+                <h2>How does the number of source articles affect the summary?</h2>
+                <p>When sentences from four articles were shuffled together, JADS scored 36.38 on ROUGE-1, compared with 23.27 for the two-step baseline. With two articles, the corresponding scores were 38.51 and 34.93. The gap widened as the input included more articles in this experiment. ROUGE-1 measures word overlap with the reference summaries.</p>
+                <p class="source-note">See <a href="https://arxiv.org/pdf/2405.18642#page=6">Table 2</a> for details.</p>
+            </section>
             <section id="cite">
                 <h2>Cite this paper</h2>
                 <p class="identifier">DOI <a href="https://doi.org/10.48550/arXiv.2405.18642">10.48550/arXiv.2405.18642</a></p>
@@ -129,9 +133,10 @@
 }</code></pre>
                 <div class="paper-links">
                     <a href="citation.bib" download="jads.bib">Download BibTeX</a>
-                    <a href="/publications.json" download>All papers (CSL JSON)</a>
+                    <a href="citation.json" download="jads.json">Download CSL JSON</a>
                 </div>
             </section>
+            <section id="related"><h2>Related work</h2><ul><li><a href="/papers/s2vntm/">S2vNTM: Semi-supervised vMF Neural Topic Modeling</a></li><li><a href="/papers/kdstm/">KDSTM: Neural Semi-supervised Topic Modeling with Knowledge Distillation</a></li></ul></section>
         </article>
         <footer><a href="/#publications">← All papers by Jay Desai</a></footer>
     </main>

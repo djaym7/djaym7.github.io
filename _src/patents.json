@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "us11694437b1",
+    "title": "Computer Vision Based Safety Hazard Detection",
+    "authors": [
+      "Jay Manishbhai Desai",
+      "Santhosh Mani",
+      "Bo Wang",
+      "Kausic Gunasekar"
+    ],
+    "number": "US11694437B1",
+    "display": "US 11,694,437 B1",
+    "application": "17/192,557",
+    "filed": "2021-03-04",
+    "date": "2023-07-04",
+    "assignee": "Amazon Technologies, Inc.",
+    "source": "https://patents.google.com/patent/US11694437B1/en",
+    "pdf": "https://patentimages.storage.googleapis.com/2b/12/66/b4912187369f42/US11694437.pdf",
+    "topics": "computer vision, workplace safety, object detection, floor zones, footprint estimation",
+    "description": "US 11,694,437 B1 by Jay Desai and co-inventors describes how computer vision can detect an object that violates a floor-zone safety rule.",
+    "summary": "An object can look as if it blocks a walkway even when its base sits outside the walkway. The camera angle makes the distinction hard to see. The method described in the patent estimates the area where the object touches the floor and compares that footprint with a marked zone.",
+    "example": "Imagine a cart beside a marked aisle. The top of the cart may appear over the aisle in a camera image. The method checks whether the estimated footprint overlaps the aisle and whether the rule for that zone prohibits carts. When both conditions hold, the system generates a violation report.",
+    "related": [
+      "smartphone-obstacle-detection"
+    ]
+  }
+]

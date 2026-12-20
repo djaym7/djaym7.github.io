@@ -1,0 +1,43 @@
+[
+  {
+    "id": "smartphone-obstacle-detection",
+    "type": "paper-conference",
+    "title": "Smartphone-Based Obstacle Detection for Visually Impaired People",
+    "author": [
+      {
+        "given": "Samir",
+        "family": "Patel"
+      },
+      {
+        "given": "Amit",
+        "family": "Kumar"
+      },
+      {
+        "given": "Pradeep",
+        "family": "Yadav"
+      },
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Dipali",
+        "family": "Patil"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          3
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1109/ICIIECS.2017.8275916",
+    "keyword": "assistive technology, obstacle detection, computer vision, ultrasonic sensing, accessible navigation",
+    "container-title": "2017 International Conference on Innovations in Information, Embedded and Communication Systems (ICIIECS)",
+    "DOI": "10.1109/ICIIECS.2017.8275916",
+    "page": "1-3",
+    "publisher": "IEEE"
+  }
+]

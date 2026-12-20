@@ -1,6 +1,6 @@
 # Jay Desai
 
-> Papers and preprints by Jay Desai and collaborators. The newest paper is first.
+> Papers, preprints and patents by Jay Desai and collaborators. The newest paper is first.
 
 ## Papers
 
@@ -13,6 +13,10 @@
 - [KDSTM: Neural Semi-supervised Topic Modeling with Knowledge Distillation](https://djaym7.com/papers/kdstm/) (2022). KDSTM combines knowledge distillation and topic modeling to classify documents with few labels and no pretrained embeddings. [Source](https://pml4dc.github.io/iclr2022/pdf/PML4DC_ICLR2022_11.pdf)
 - [Attention-based Region of Interest (ROI) Detection for Speech Emotion Recognition](https://djaym7.com/papers/speech-emotion-recognition/) (2022). An attention-based approach finds the moments in audio and video that carry cues to a speaker’s emotion and compares those regions across modalities. [Source](https://arxiv.org/abs/2203.03428)
 - [Smartphone-Based Obstacle Detection for Visually Impaired People](https://djaym7.com/papers/smartphone-obstacle-detection/) (2017). A smartphone-based assistive system pairs ultrasonic distance measurements with camera-based object recognition and audio and vibration feedback. [Source](https://doi.org/10.1109/ICIIECS.2017.8275916)
+
+## Patents
+
+- [Computer Vision Based Safety Hazard Detection](https://djaym7.com/patents/us11694437b1/) · US 11,694,437 B1 · 2023-07-04. US 11,694,437 B1 by Jay Desai and co-inventors describes how computer vision can detect an object that violates a floor-zone safety rule. [Source](https://patents.google.com/patent/US11694437B1/en)
 
 ## References
 

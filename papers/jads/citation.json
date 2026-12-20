@@ -1,0 +1,35 @@
+[
+  {
+    "id": "jads",
+    "type": "article",
+    "title": "JADS: A Framework for Self-supervised Joint Aspect Discovery and Summarization",
+    "author": [
+      {
+        "given": "Xiaobo",
+        "family": "Guo"
+      },
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Srinivasan H.",
+        "family": "Sengamedu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          5,
+          28
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2405.18642",
+    "keyword": "multi-document summarization, aspect discovery, self-supervised learning, topic discovery",
+    "DOI": "10.48550/arXiv.2405.18642",
+    "archive": "arXiv",
+    "archive_location": "2405.18642"
+  }
+]

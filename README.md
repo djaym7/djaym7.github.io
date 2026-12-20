@@ -72,3 +72,5 @@ The hexadecimal text file at the root is the public IndexNow domain verification
 - Responsive design (mobile-friendly)
 - No JavaScript frameworks or build tools
 - Fast loading (pure HTML + CSS, minimal inline JS for theme toggle)
+
+The publication exports include public patent grants from `_src/patents.json`. Add only public records. Each paper and patent folder contains its own BibTeX and CSL JSON. Related work links use stable slugs, and the results sections cite the source document. Retain the Google verification meta tag in the homepage head so the site stays verified in Search Console.

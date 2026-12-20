@@ -1,0 +1,41 @@
+[
+  {
+    "id": "s2vntm",
+    "type": "paper-conference",
+    "title": "S2vNTM: Semi-supervised vMF Neural Topic Modeling",
+    "author": [
+      {
+        "given": "Weijie",
+        "family": "Xu"
+      },
+      {
+        "given": "Jay",
+        "family": "Desai"
+      },
+      {
+        "given": "Srinivasan",
+        "family": "Sengamedu"
+      },
+      {
+        "given": "Xiaoyu",
+        "family": "Jiang"
+      },
+      {
+        "given": "Francis",
+        "family": "Iannacci"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          5,
+          5
+        ]
+      ]
+    },
+    "URL": "https://pml4dc.github.io/iclr2023/pdf/PML4DC_ICLR2023_30.pdf",
+    "keyword": "semi-supervised learning, neural topic modeling, seed keywords, text classification, von Mises–Fisher distribution",
+    "container-title": "Workshop on Practical Machine Learning for Developing Countries (PML4DC) at ICLR 2023"
+  }
+]
