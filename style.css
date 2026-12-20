@@ -137,11 +137,6 @@ a:hover { text-decoration: underline; }
 }
 .section-note { margin-top: 0.8rem; font-size: 0.95rem; }
 .bio-text + .bio-text { margin-top: 0.8rem; }
-.lead {
-    font: 1.54rem/1.4 Georgia, serif;
-    text-wrap: pretty;
-}
-
 /* ===== Papers and patents ===== */
 .pub-list { list-style: none; }
 .pub-item {
@@ -201,7 +196,6 @@ a:hover { text-decoration: underline; }
     .avatar-img { grid-row: 1 / 4; width: 96px; height: 96px; margin: 0; }
     .profile-affiliation, .profile-title, .profile-name { margin: 0; }
     .profile-links { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; gap: 1.25rem; margin-top: 1rem; }
-    .lead { font-size: 1.34rem; }
     .section { margin-bottom: 2rem; }
     .exp-item { flex-direction: column; gap: 0.2rem; }
     .exp-date { min-width: auto; }
